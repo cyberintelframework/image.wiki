@@ -9,3 +9,7 @@ http://www.aptly.info/
 https://launchpad.net/ubuntu/+ppas
 https://wiki.debian.org/SettingUpSignedAptRepositoryWithReprepro
 https://bintray.com/
+
+# Docker
+
+https://registry.hub.docker.com/repos/cyberintelframework/
