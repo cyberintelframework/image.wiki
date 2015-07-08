@@ -8,3 +8,4 @@ http://live.debian.net/manual/stable/html/live-manual/toc.en.html
 http://www.aptly.info/
 https://launchpad.net/ubuntu/+ppas
 https://wiki.debian.org/SettingUpSignedAptRepositoryWithReprepro
+https://bintray.com/
